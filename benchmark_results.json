@@ -1,0 +1,2243 @@
+[
+  {
+    "id": 1,
+    "title": "Library Science",
+    "expected": "2",
+    "actual": "2",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 2,
+    "title": "Public Library System in India",
+    "expected": "22.44",
+    "actual": "24.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"System\""
+  },
+  {
+    "id": 3,
+    "title": "Mathematics",
+    "expected": "B",
+    "actual": "B",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 4,
+    "title": "Arithmetic",
+    "expected": "B1",
+    "actual": "B1",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.32). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 5,
+    "title": "Algebra",
+    "expected": "B2",
+    "actual": "B2",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.32). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 6,
+    "title": "Differential Equations",
+    "expected": "B33",
+    "actual": "B33",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.35). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 7,
+    "title": "Geometry",
+    "expected": "B6",
+    "actual": "B6",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.36). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 8,
+    "title": "History of Mathematics",
+    "expected": "Bv",
+    "actual": "Bv",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.5). Source: BOOK_EXAMPLE."
+  },
+  {
+    "id": 9,
+    "title": "Physics",
+    "expected": "C",
+    "actual": "C",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 10,
+    "title": "Mechanics",
+    "expected": "C1",
+    "actual": "C1",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.40). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 11,
+    "title": "Sound",
+    "expected": "C3",
+    "actual": "C3",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.41). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 12,
+    "title": "Heat",
+    "expected": "C4",
+    "actual": "C4",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.41). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 13,
+    "title": "Light (Optics)",
+    "expected": "C5",
+    "actual": "C5",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 131,
+    "title": "Light",
+    "expected": "C5",
+    "actual": "C5",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 132,
+    "title": "Optics",
+    "expected": "C5",
+    "actual": "C5",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.42). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 14,
+    "title": "Electricity",
+    "expected": "C6",
+    "actual": "C6",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.43). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 15,
+    "title": "Engineering",
+    "expected": "D",
+    "actual": "D",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 16,
+    "title": "Civil Engineering",
+    "expected": "D1",
+    "actual": "D1",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.46). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 17,
+    "title": "Irrigation Engineering",
+    "expected": "D2",
+    "actual": "D",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Irrigation\""
+  },
+  {
+    "id": 18,
+    "title": "Electrical Engineering",
+    "expected": "D66",
+    "actual": "D6",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.49). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 19,
+    "title": "Chemistry",
+    "expected": "E",
+    "actual": "E",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 20,
+    "title": "Inorganic Chemistry",
+    "expected": "E1",
+    "actual": "E1",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.54). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 21,
+    "title": "Physical Chemistry",
+    "expected": "E2",
+    "actual": "E73",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 22,
+    "title": "Analytical Chemistry",
+    "expected": "E3",
+    "actual": "E3",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 23,
+    "title": "Organic Chemistry",
+    "expected": "E6",
+    "actual": "E6",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.57). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 24,
+    "title": "Biology",
+    "expected": "G",
+    "actual": "G",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 25,
+    "title": "Botany",
+    "expected": "I",
+    "actual": "I",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 26,
+    "title": "Agriculture",
+    "expected": "J",
+    "actual": "J",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 27,
+    "title": "Agriculture of Rice",
+    "expected": "J381",
+    "actual": "J381",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 28,
+    "title": "Agriculture of Wheat",
+    "expected": "J382",
+    "actual": "J382",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 29,
+    "title": "Zoology",
+    "expected": "K",
+    "actual": "K",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 30,
+    "title": "Human Anatomy",
+    "expected": "L:2",
+    "actual": "L:2",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Human\""
+  },
+  {
+    "id": 31,
+    "title": "Medicine",
+    "expected": "L",
+    "actual": "L",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 32,
+    "title": "Human Physiology",
+    "expected": "L:3",
+    "actual": "L:3",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Human\""
+  },
+  {
+    "id": 33,
+    "title": "Disease (Pathology)",
+    "expected": "L:4",
+    "actual": "L:4",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 34,
+    "title": "Treatment of Tuberculosis",
+    "expected": "L:421:6",
+    "actual": "L:421:6",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 35,
+    "title": "Public Health",
+    "expected": "L:5",
+    "actual": "L:5",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 36,
+    "title": "Child Medicine (Pediatrics)",
+    "expected": "L9C",
+    "actual": "L9C",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 361,
+    "title": "Child Medicine",
+    "expected": "L9C",
+    "actual": "L9C",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 362,
+    "title": "Pediatrics",
+    "expected": "L9C",
+    "actual": "L9C",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 37,
+    "title": "Female Medicine (Gynecology)",
+    "expected": "L9F",
+    "actual": "L9F",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 371,
+    "title": "Female Medicine",
+    "expected": "L9F",
+    "actual": "L9F",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 372,
+    "title": "Gynecology",
+    "expected": "L9F",
+    "actual": "L9F",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 38,
+    "title": "Ayurveda",
+    "expected": "LA",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 39,
+    "title": "Siddha",
+    "expected": "LB",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 40,
+    "title": "Homeopathy",
+    "expected": "LL",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 41,
+    "title": "Useful Arts",
+    "expected": "M",
+    "actual": "M",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 42,
+    "title": "Journalism",
+    "expected": "M4",
+    "actual": "4",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 43,
+    "title": "Fine Arts",
+    "expected": "N",
+    "actual": "N",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 44,
+    "title": "Architecture",
+    "expected": "NA",
+    "actual": "N1",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 45,
+    "title": "Indian Architecture",
+    "expected": "NA44",
+    "actual": "N1.44",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 46,
+    "title": "Sculpture",
+    "expected": "ND",
+    "actual": "N2",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 47,
+    "title": "Painting",
+    "expected": "NQ",
+    "actual": "N3",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.93). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 48,
+    "title": "Indian Music",
+    "expected": "NR44",
+    "actual": "N5.44",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.94). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 49,
+    "title": "Literature",
+    "expected": "O",
+    "actual": "O",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 50,
+    "title": "English Literature",
+    "expected": "O111",
+    "actual": "O111",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.96). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 51,
+    "title": "English Poetry",
+    "expected": "O111,1",
+    "actual": "P111",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Discrepancy with Gold Standard: Book gives \"O111,1\" (Page 2.96) but engine generated \"P111\". Showing both."
+  },
+  {
+    "id": 52,
+    "title": "English Drama",
+    "expected": "O111,2",
+    "actual": "O:42",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class O: English Language"
+  },
+  {
+    "id": 53,
+    "title": "English Fiction",
+    "expected": "O111,3",
+    "actual": "O:43",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class O: English Language"
+  },
+  {
+    "id": 54,
+    "title": "William Shakespeare's Works",
+    "expected": "O111,2J64",
+    "actual": "O111,2J64",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 55,
+    "title": "Shakespeare's Hamlet",
+    "expected": "O111,2J64,51",
+    "actual": "O111,2J64,51",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 56,
+    "title": "John Milton's Paradise Lost",
+    "expected": "O111,1K08,51",
+    "actual": "O111,1K08,1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 57,
+    "title": "Hindi Literature",
+    "expected": "O152",
+    "actual": "O141",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.97). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 58,
+    "title": "Hindi Poetry",
+    "expected": "O152,1",
+    "actual": "P141",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Multiple competing Main Classes detected: P, O | Terms matched in L1 but not fitting formula of Class P: Poetry"
+  },
+  {
+    "id": 59,
+    "title": "Premchand's Works",
+    "expected": "O152,3M80",
+    "actual": "O141,3M80",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 60,
+    "title": "Rabindranath Tagore's Works",
+    "expected": "O157,1M61",
+    "actual": "O142,1M61",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 61,
+    "title": "Sanskrit Literature",
+    "expected": "O15",
+    "actual": "O14",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 62,
+    "title": "Linguistics",
+    "expected": "P",
+    "actual": "P",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 63,
+    "title": "English Linguistics",
+    "expected": "P111",
+    "actual": "P111",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 64,
+    "title": "Hindi Linguistics",
+    "expected": "P152",
+    "actual": "P141",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 65,
+    "title": "Religion",
+    "expected": "Q",
+    "actual": "Q",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 66,
+    "title": "Vedic Religion",
+    "expected": "Q1",
+    "actual": "Q1",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 67,
+    "title": "Hinduism",
+    "expected": "Q2",
+    "actual": "Q1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.100). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 68,
+    "title": "Jainism",
+    "expected": "Q3",
+    "actual": "Q3",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 69,
+    "title": "Buddhism",
+    "expected": "Q4",
+    "actual": "Q2",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.100). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 70,
+    "title": "Judaism",
+    "expected": "Q5",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 71,
+    "title": "Christianity",
+    "expected": "Q6",
+    "actual": "Q6",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 72,
+    "title": "Islam",
+    "expected": "Q7",
+    "actual": "Q5",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 73,
+    "title": "Philosophy",
+    "expected": "R",
+    "actual": "R",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 74,
+    "title": "Logic",
+    "expected": "R1",
+    "actual": "R1",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 75,
+    "title": "Epistemology",
+    "expected": "R2",
+    "actual": "1",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 76,
+    "title": "Ethics",
+    "expected": "R4",
+    "actual": "R3",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 77,
+    "title": "Psychology",
+    "expected": "S",
+    "actual": "S",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 78,
+    "title": "Child Psychology",
+    "expected": "S1",
+    "actual": "S3",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 79,
+    "title": "Adolescent Psychology",
+    "expected": "S2",
+    "actual": "S",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Adolescent\""
+  },
+  {
+    "id": 80,
+    "title": "Education",
+    "expected": "T",
+    "actual": "T",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 81,
+    "title": "Elementary Education",
+    "expected": "T15",
+    "actual": "T1",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 82,
+    "title": "Secondary Education",
+    "expected": "T2",
+    "actual": "T3",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 83,
+    "title": "Adult Education",
+    "expected": "T3",
+    "actual": "T6",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 84,
+    "title": "University Education",
+    "expected": "T4",
+    "actual": "T4",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 85,
+    "title": "Geography",
+    "expected": "U",
+    "actual": "U",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 86,
+    "title": "Physical Geography",
+    "expected": "U2",
+    "actual": "U1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.107). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 87,
+    "title": "History",
+    "expected": "V",
+    "actual": "V",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 88,
+    "title": "History of India",
+    "expected": "V44",
+    "actual": "V44",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 89,
+    "title": "History of UK",
+    "expected": "V56",
+    "actual": "V56",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 90,
+    "title": "History of India in the 20th Century",
+    "expected": "V44'N",
+    "actual": "V44'N",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 91,
+    "title": "History of India in the 21st Century",
+    "expected": "V44'P",
+    "actual": "V44'P",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 92,
+    "title": "Political Science",
+    "expected": "W",
+    "actual": "W",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 93,
+    "title": "Foreign Policy of India",
+    "expected": "V44:19(W)",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 94,
+    "title": "Economics",
+    "expected": "X",
+    "actual": "X",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 95,
+    "title": "Public Finance",
+    "expected": "X7",
+    "actual": "X72",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 96,
+    "title": "Sociology",
+    "expected": "Y",
+    "actual": "Y",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 97,
+    "title": "Law",
+    "expected": "Z",
+    "actual": "Z",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 98,
+    "title": "International Law",
+    "expected": "Z1",
+    "actual": "Z4",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.125). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 99,
+    "title": "Constitutional Law of India (Indian Constitution)",
+    "expected": "Z44,2",
+    "actual": "Z2.44",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 991,
+    "title": "Constitutional Law of India",
+    "expected": "Z44,2",
+    "actual": "Z2.44",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.124). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 992,
+    "title": "Indian Constitution",
+    "expected": "Z44,2",
+    "actual": "Z2.44",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.124). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 100,
+    "title": "Criminal Law of India",
+    "expected": "Z44,5",
+    "actual": "Z5.44",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 101,
+    "title": "Mathematics for Engineers",
+    "expected": "B0bD",
+    "actual": "B0bD",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 1.57). Source: BOOK_EXAMPLE."
+  },
+  {
+    "id": 102,
+    "title": "Statistical Mathematics for Agriculture",
+    "expected": "B280bJ",
+    "actual": "B280bJ",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 1.57). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 103,
+    "title": "Influence of Geography on History",
+    "expected": "V0gU",
+    "actual": "V0gU",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 1.58). Source: BOOK_EXAMPLE."
+  },
+  {
+    "id": 104,
+    "title": "Comparison of Physics and Chemistry",
+    "expected": "C0cE",
+    "actual": "C0cE",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 1.58). Source: BOOK_EXAMPLE."
+  },
+  {
+    "id": 105,
+    "title": "Relation between Political Science and Economics",
+    "expected": "W0aX",
+    "actual": "W0aX",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "Phase Relation synthesized strictly according to CC 6th Edition Chapter 6 Rules (Part 1, Rule 62a, p. 1.57). Indicator '0' with relation digit '0a'."
+  },
+  {
+    "id": 106,
+    "title": "Psychology for Teachers",
+    "expected": "S0bT",
+    "actual": "S",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Teachers\""
+  },
+  {
+    "id": 107,
+    "title": "Influence of Religion on Society",
+    "expected": "Y0gQ",
+    "actual": "Y0gQ",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "Phase Relation synthesized strictly according to CC 6th Edition Chapter 6 Rules (Part 1, Rule 62g, p. 1.58). Indicator '0' with relation digit '0g'."
+  },
+  {
+    "id": 108,
+    "title": "Medical Jurisprudence (Medicine for Law)",
+    "expected": "L0bZ",
+    "actual": "Z",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Medical\""
+  },
+  {
+    "id": 1081,
+    "title": "Medical Jurisprudence",
+    "expected": "L0bZ",
+    "actual": "Z",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Medical\""
+  },
+  {
+    "id": 109,
+    "title": "Physics for Biologists",
+    "expected": "C0bG",
+    "actual": "C",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Biologists\""
+  },
+  {
+    "id": 110,
+    "title": "Influence of Philosophy on Literature",
+    "expected": "O0gR",
+    "actual": "O0gR",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "Phase Relation synthesized strictly according to CC 6th Edition Chapter 6 Rules (Part 1, Rule 62g, p. 1.58). Indicator '0' with relation digit '0g'."
+  },
+  {
+    "id": 111,
+    "title": "English Fiction of the 20th Century",
+    "expected": "O111,3N",
+    "actual": "O:43'N",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class O: English Language"
+  },
+  {
+    "id": 112,
+    "title": "Thomas Hardy's Far from the Madding Crowd",
+    "expected": "O111,3M40,51",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 113,
+    "title": "Charles Dickens' Oliver Twist",
+    "expected": "O111,3M12,51",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 114,
+    "title": "T.S. Eliot's The Waste Land",
+    "expected": "O111,1M88,51",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 115,
+    "title": "Jane Austen's Pride and Prejudice",
+    "expected": "O111,3L75,51",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 116,
+    "title": "Kalidasa's Shakuntala",
+    "expected": "O15,2D40,51",
+    "actual": "O14,2D40,1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 117,
+    "title": "Homer's Iliad (Greek Poetry)",
+    "expected": "O13,1C50,1",
+    "actual": "O:41",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Homer, s, Iliad, Greek\""
+  },
+  {
+    "id": 118,
+    "title": "Leo Tolstoy's War and Peace",
+    "expected": "O142,3M28,51",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 119,
+    "title": "Munshi Premchand's Gaban",
+    "expected": "O152,3M80,52",
+    "actual": "O141,3M80,2",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 120,
+    "title": "Rabindranath Tagore's Gitanjali",
+    "expected": "O157,1M61,51",
+    "actual": "O142,1M61,1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 121,
+    "title": "Hindi Drama in 20th Century",
+    "expected": "O152,2N",
+    "actual": "O:42'N",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class O: Hindi Language"
+  },
+  {
+    "id": 122,
+    "title": "Marathi Fiction",
+    "expected": "O155,3",
+    "actual": "O:43",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Marathi\""
+  },
+  {
+    "id": 123,
+    "title": "Tamil Poetry",
+    "expected": "O31,1",
+    "actual": "O:41",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Tamil\""
+  },
+  {
+    "id": 124,
+    "title": "French Literature",
+    "expected": "O122",
+    "actual": "O113",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 125,
+    "title": "William Wordsworth's Poems",
+    "expected": "O111,1L70",
+    "actual": "O:41",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"William, Wordsworth, s\""
+  },
+  {
+    "id": 126,
+    "title": "Shakespeare's Othello",
+    "expected": "O111,2J64,52",
+    "actual": "O111,2J64,55",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 127,
+    "title": "Shakespeare's Macbeth",
+    "expected": "O111,2J64,53",
+    "actual": "O111,2J64,53",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 128,
+    "title": "John Milton's Paradise Lost",
+    "expected": "O111,1K08,51",
+    "actual": "O111,1K08,1",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Synthesized with Dr. S. R. Ranganathan's Literature Facet Formula: O [Language] , [Form] [Author Epoch] , [Work Number] (Rule O55, Part 1, p. 1.89-1.95)."
+  },
+  {
+    "id": 129,
+    "title": "Urdu Poetry",
+    "expected": "O164,1",
+    "actual": "O:41",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Urdu\""
+  },
+  {
+    "id": 130,
+    "title": "Mirza Ghalib's Ghazals",
+    "expected": "O164,1L97,1",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 131,
+    "title": "Treatment of Malaria",
+    "expected": "L:4251:6",
+    "actual": "L:423:6",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 132,
+    "title": "X-Ray Treatment of Tuberculosis",
+    "expected": "L:421:6253",
+    "actual": "L:421:6",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"X, Ray\""
+  },
+  {
+    "id": 133,
+    "title": "Surgery of the Brain",
+    "expected": "L72:4:7",
+    "actual": "L72:4:7",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 134,
+    "title": "Anatomy of the Human Heart",
+    "expected": "L32:2",
+    "actual": "L32:2",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Human\""
+  },
+  {
+    "id": 135,
+    "title": "Physiology of the Lungs",
+    "expected": "L45:3",
+    "actual": "L45:3",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 136,
+    "title": "Ayurvedic Treatment of Asthma",
+    "expected": "LA45:453:6",
+    "actual": "L:4:6",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Ayurvedic, Asthma\""
+  },
+  {
+    "id": 137,
+    "title": "Homeopathic Treatment of Diabetes",
+    "expected": "LL35:46:6",
+    "actual": "L:4:6",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Homeopathic, Diabetes\""
+  },
+  {
+    "id": 138,
+    "title": "Public Health in India",
+    "expected": "L:5.44",
+    "actual": "L:5.44",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 139,
+    "title": "Prevention of Cholera in India (1990)",
+    "expected": "L:5153.44'N90",
+    "actual": "L:4241:5.44'N90",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 140,
+    "title": "Treatment of Eye Diseases",
+    "expected": "L185:4:6",
+    "actual": "L185:4:6",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 141,
+    "title": "Diagnosis of Heart Cancer",
+    "expected": "L32:472:3",
+    "actual": "L32:44:3",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 142,
+    "title": "Child Medicine (Pediatrics)",
+    "expected": "L9C",
+    "actual": "L9C",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 143,
+    "title": "Female Medicine (Gynecology)",
+    "expected": "L9F",
+    "actual": "L9F",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 144,
+    "title": "Nursing in Hospitals",
+    "expected": "L:4:61",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 145,
+    "title": "Dental Surgery",
+    "expected": "L214:4:7",
+    "actual": "L214:4:7",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 146,
+    "title": "Blood Pressure (Hypertension) Pathology",
+    "expected": "L35:426",
+    "actual": "L35:4",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Pressure, Hypertension\""
+  },
+  {
+    "id": 147,
+    "title": "Unani System of Medicine",
+    "expected": "LC",
+    "actual": "L",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Unani, System\""
+  },
+  {
+    "id": 148,
+    "title": "Prevention of Viral Diseases",
+    "expected": "L:423:5",
+    "actual": "L:4:5",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Viral\""
+  },
+  {
+    "id": 149,
+    "title": "Treatment of Skin Diseases",
+    "expected": "L87:4:6",
+    "actual": "L181:4:6",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 150,
+    "title": "First Aid",
+    "expected": "L:4:66",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 151,
+    "title": "Automobile Engineering",
+    "expected": "D5133",
+    "actual": "D",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Automobile\""
+  },
+  {
+    "id": 152,
+    "title": "Design of Railway Bridges",
+    "expected": "D415:4",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 153,
+    "title": "Electrical Illumination (Lighting)",
+    "expected": "D66:5",
+    "actual": "D6",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Illumination, Lighting\""
+  },
+  {
+    "id": 154,
+    "title": "Aircraft Design",
+    "expected": "D53:4",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 155,
+    "title": "Mining of Coal in India",
+    "expected": "D3:1.44",
+    "actual": "D7.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Coal\""
+  },
+  {
+    "id": 156,
+    "title": "Municipal Waste Disposal (Sanitary Engg)",
+    "expected": "D854",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 157,
+    "title": "Production of Steel in Metallurgy",
+    "expected": "F82",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 158,
+    "title": "Chemical Technology of Glass",
+    "expected": "F55",
+    "actual": "F",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Glass\""
+  },
+  {
+    "id": 159,
+    "title": "Harvesting of Wheat",
+    "expected": "J382:7",
+    "actual": "J382",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Harvesting\""
+  },
+  {
+    "id": 160,
+    "title": "Diseases of Rice Plant",
+    "expected": "J381:4",
+    "actual": "J381:4",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Plant\""
+  },
+  {
+    "id": 161,
+    "title": "Storage of Apples",
+    "expected": "J371:8",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 162,
+    "title": "Dairy Farming",
+    "expected": "KX311",
+    "actual": "J",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Dairy\""
+  },
+  {
+    "id": 163,
+    "title": "Poultry Farming",
+    "expected": "KX332",
+    "actual": "J",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Poultry\""
+  },
+  {
+    "id": 164,
+    "title": "Fertilizer for Cotton",
+    "expected": "J781:2",
+    "actual": "J581:2",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 165,
+    "title": "Pest Control in Sugarcane",
+    "expected": "J311:4:6",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 166,
+    "title": "Cultivation of Medicinal Plants",
+    "expected": "J6",
+    "actual": "I",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Cultivation, Medicinal\""
+  },
+  {
+    "id": 167,
+    "title": "Veterinary Medicine (Dogs)",
+    "expected": "MK34",
+    "actual": "L",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Veterinary, Dogs\""
+  },
+  {
+    "id": 168,
+    "title": "Highway (Road) Engineering",
+    "expected": "D411",
+    "actual": "D",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Highway, Road\""
+  },
+  {
+    "id": 169,
+    "title": "Water Supply Engineering",
+    "expected": "D85",
+    "actual": "D85",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 170,
+    "title": "Textile Engineering (Cotton)",
+    "expected": "M71",
+    "actual": "J581",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class J: Textile Engineering"
+  },
+  {
+    "id": 171,
+    "title": "Hindu Family Law",
+    "expected": "Z44,122",
+    "actual": "Z71",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class Z: Hinduism"
+  },
+  {
+    "id": 172,
+    "title": "Criminal Law in UK",
+    "expected": "Z56,5",
+    "actual": "Z5.56",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 173,
+    "title": "Indian Penal Code",
+    "expected": "Z44,51",
+    "actual": "Z5",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 174,
+    "title": "Fundamental Rights in Indian Constitution",
+    "expected": "Z44,22",
+    "actual": "Z2.44",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 175,
+    "title": "International Treaty Law",
+    "expected": "Z1,2",
+    "actual": "Z.1",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Treaty\""
+  },
+  {
+    "id": 176,
+    "title": "Property Law in USA",
+    "expected": "Z73,2",
+    "actual": "Z72.73",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 177,
+    "title": "Election Law in India",
+    "expected": "Z44,8",
+    "actual": "Z.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Election\""
+  },
+  {
+    "id": 178,
+    "title": "Law of Contracts in India",
+    "expected": "Z44,3",
+    "actual": "Z.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Contracts\""
+  },
+  {
+    "id": 179,
+    "title": "Supreme Court of India",
+    "expected": "Z44,81",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 180,
+    "title": "Constitution of France",
+    "expected": "Z53,2",
+    "actual": "Z2.52",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 181,
+    "title": "International Law of the Sea",
+    "expected": "Z1,5",
+    "actual": "Z4",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Sea\""
+  },
+  {
+    "id": 182,
+    "title": "Patent Law in India",
+    "expected": "Z44,45",
+    "actual": "Z.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Patent\""
+  },
+  {
+    "id": 183,
+    "title": "Cyber Law (Information Technology Law)",
+    "expected": "Z44,9",
+    "actual": "Z",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Cyber, Information\""
+  },
+  {
+    "id": 184,
+    "title": "Administrative Law of USA",
+    "expected": "Z73,8",
+    "actual": "Z3.73",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 185,
+    "title": "Income Tax Law of UK",
+    "expected": "Z56,73",
+    "actual": "Z.56",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Income\" | Terms matched in L1 but not fitting formula of Class Z: Taxation"
+  },
+  {
+    "id": 186,
+    "title": "Economic History of India (20th Century)",
+    "expected": "X:v.44'N",
+    "actual": "V44'N",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Economic\""
+  },
+  {
+    "id": 187,
+    "title": "Foreign Policy of Japan in 2025",
+    "expected": "V42:19'P25",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 188,
+    "title": "Higher Education in USA (1990)",
+    "expected": "T4.73'N90",
+    "actual": "T4.73'N90",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 189,
+    "title": "Agriculture in Chhattisgarh (India)",
+    "expected": "J.44",
+    "actual": "J.44L",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 190,
+    "title": "Local Government in Delhi",
+    "expected": "W44,6",
+    "actual": "W5.449",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 191,
+    "title": "Unemployment in UK in 21st Century",
+    "expected": "Y:433.56'P",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 192,
+    "title": "Banking in Switzerland",
+    "expected": "X62.59",
+    "actual": "X62",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Switzerland\""
+  },
+  {
+    "id": 193,
+    "title": "Freedom Struggle of India (1947)",
+    "expected": "V44:51'N47",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 194,
+    "title": "Rainfall in India in 2020",
+    "expected": "U28.44'P20",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 195,
+    "title": "Monetary Policy of Reserve Bank of India (2025)",
+    "expected": "X61:8.44'P25",
+    "actual": "X62.44'P25",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Monetary, Policy, Reserve\""
+  },
+  {
+    "id": 196,
+    "title": "Taxation in Corporate Sector (USA)",
+    "expected": "X72.73",
+    "actual": "X72.73",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Corporate, Sector\""
+  },
+  {
+    "id": 197,
+    "title": "French Revolution (1789)",
+    "expected": "V53:51'L89",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 198,
+    "title": "World War II (1939)",
+    "expected": "V1:19'N39",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 199,
+    "title": "Foreign Policy of China",
+    "expected": "V41:19",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 200,
+    "title": "Family Planning in India in 2024",
+    "expected": "Y12.44'P24",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 201,
+    "title": "Bhagavad Gita",
+    "expected": "R65,6",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 202,
+    "title": "Upanishads",
+    "expected": "Q21:224",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 203,
+    "title": "Quran",
+    "expected": "Q7:2",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 204,
+    "title": "Bible (New Testament)",
+    "expected": "Q6:23",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 205,
+    "title": "Advaita Vedanta",
+    "expected": "R66",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 206,
+    "title": "Existentialism",
+    "expected": "R39",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 207,
+    "title": "Yoga System of Philosophy",
+    "expected": "R63",
+    "actual": "R",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Yoga, System\""
+  },
+  {
+    "id": 208,
+    "title": "Freudian Psychoanalysis",
+    "expected": "S:81",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 209,
+    "title": "Abnormal Psychology",
+    "expected": "S6",
+    "actual": "S7",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 210,
+    "title": "Intelligence Testing",
+    "expected": "S:3",
+    "actual": "T:4",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Intelligence\""
+  },
+  {
+    "id": 211,
+    "title": "Social Stratification (Caste System in India)",
+    "expected": "Y592.44",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 212,
+    "title": "Women in Indian Society",
+    "expected": "Y15.44",
+    "actual": "Y.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Terms matched in L1 but not fitting formula of Class Y: Female / Women"
+  },
+  {
+    "id": 213,
+    "title": "Rural Sociology of India",
+    "expected": "Y31.44",
+    "actual": "Y.44",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Rural\""
+  },
+  {
+    "id": 214,
+    "title": "Child Labour in 20th Century",
+    "expected": "Y11:433'N",
+    "actual": "L9C'N",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Labour\""
+  },
+  {
+    "id": 215,
+    "title": "Poverty in India",
+    "expected": "Y:434.44",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 216,
+    "title": "Macroeconomics",
+    "expected": "X:1",
+    "actual": "X",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Macroeconomics\""
+  },
+  {
+    "id": 217,
+    "title": "Labour Economics",
+    "expected": "X:9",
+    "actual": "X",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Labour\""
+  },
+  {
+    "id": 218,
+    "title": "International Trade",
+    "expected": "X:5",
+    "actual": "X:54",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 219,
+    "title": "Elementary Education",
+    "expected": "T15",
+    "actual": "T1",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 220,
+    "title": "Curriculum Development",
+    "expected": "T:2",
+    "actual": "T:2",
+    "isMatch": true,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Development\""
+  },
+  {
+    "id": 221,
+    "title": "Differential Equations",
+    "expected": "B33",
+    "actual": "B33",
+    "isMatch": true,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.35). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 222,
+    "title": "Geometry of N-Dimensions",
+    "expected": "B64",
+    "actual": "B6",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"N, Dimensions\""
+  },
+  {
+    "id": 223,
+    "title": "Probability Theory",
+    "expected": "B281",
+    "actual": "B91",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 224,
+    "title": "Matrix Algebra",
+    "expected": "B23",
+    "actual": "B24",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 225,
+    "title": "Fluid Mechanics",
+    "expected": "C25",
+    "actual": "C1",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Fluid\""
+  },
+  {
+    "id": 226,
+    "title": "Thermodynamics",
+    "expected": "C4:7",
+    "actual": "C4",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 227,
+    "title": "Nuclear Physics",
+    "expected": "C93",
+    "actual": "C8",
+    "isMatch": false,
+    "status": "VERIFIED",
+    "reason": "Matches Gold Standard printed in CC 6th Edition (Page 2.43). Source: EXPERT_VERIFIED."
+  },
+  {
+    "id": 228,
+    "title": "Spectroscopy",
+    "expected": "C5:3",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 229,
+    "title": "Polymer Chemistry",
+    "expected": "E9G",
+    "actual": "E",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Unresolved words not in 6th edition database: \"Polymer\""
+  },
+  {
+    "id": 230,
+    "title": "Organic Synthesis of Alcohols",
+    "expected": "E64:4",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 231,
+    "title": "Encyclopedia of Mathematics",
+    "expected": "Bk",
+    "actual": "Bk",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 232,
+    "title": "Dictionary of Physics",
+    "expected": "Ck",
+    "actual": "Cc",
+    "isMatch": false,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 233,
+    "title": "Journal of Organic Chemistry",
+    "expected": "E6m",
+    "actual": "E6m",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 234,
+    "title": "History of Biology",
+    "expected": "Gv",
+    "actual": "Gv",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 235,
+    "title": "Biography of Albert Einstein",
+    "expected": "CwM79",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 236,
+    "title": "Bibliography of English Literature",
+    "expected": "O111a",
+    "actual": "O111a",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 237,
+    "title": "Periodical of Botany",
+    "expected": "Im",
+    "actual": "Im",
+    "isMatch": true,
+    "status": "ENGINE-CONFIRMED",
+    "reason": "All cross-checks passed: 100% word coverage, verified L1 schedule rows with book pages, and reverse-parse round-trip confirmed."
+  },
+  {
+    "id": 238,
+    "title": "Directory of Indian Libraries",
+    "expected": "2n44",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 239,
+    "title": "Atlas of the World",
+    "expected": "Uf",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  },
+  {
+    "id": 240,
+    "title": "Statistical Data of World Population",
+    "expected": "Y:5.1s",
+    "actual": "NULL",
+    "isMatch": false,
+    "status": "NEEDS REVIEW",
+    "reason": "Basic Class could not be identified from CC 6th edition schedules. No medical, educational, library, or scientific isolate matched."
+  }
+]

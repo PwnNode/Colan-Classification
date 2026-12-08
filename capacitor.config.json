@@ -1,0 +1,6 @@
+{
+  "appId": "com.colonclassification.cc6th",
+  "appName": "Colon Classification (CC 6th)",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Colon Classification (CC 6th)</string>
+    <string name="title_activity_main">Colon Classification (CC 6th)</string>
+    <string name="package_name">com.colonclassification.cc6th</string>
+    <string name="custom_url_scheme">com.colonclassification.cc6th</string>
+</resources>
